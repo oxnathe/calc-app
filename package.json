@@ -1,0 +1,14 @@
+{
+  "name": "calc-app",
+  "version": "1.0.0",
+  "description": "Node.js calculator demonstrating built-in, third-party, and custom modules",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js --help",
+    "calc": "node index.js"
+  },
+  "dependencies": {
+    "yargs": "^17.7.2"
+  }
+}
